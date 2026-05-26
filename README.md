@@ -7,7 +7,7 @@
   <a href="https://harshad-selokar.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit-green?logo=google-chrome&style=for-the-badge" alt="Portfolio"/>
   </a>
-  <img src="https://img.shields.io/badge/Skills-MERN%20Stack%20%7C%20Agentic%2FAI%20%7C%20DevOps-ff69b4?style=for-the-badge" alt="Skills"/>
+  <img src="https://img.shields.io/badge/Skills-MERN%20Stack%20%7C%20Agentic%20AI%20%7C%20DevOps-ff69b4?style=for-the-badge" alt="Skills"/>
   <img src="https://img.shields.io/badge/Open%20Source-Enthusiast-yellowgreen?style=for-the-badge" alt="Open Source"/>
 </p>
 
