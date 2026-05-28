@@ -20,7 +20,7 @@
 ## 📝 About Me
 
 - 🎓 Student & Intern passionate about technology and innovation.
-- 💻 Building with the **MERN stack**, exploring **AI/ML** and **Agentic AI**, and contributing to **open source**.
+- 💻 Building with the **MERN stack**, exploring **DevOps** and **Agentic AI**, and contributing to **open source**.
 - 🚀 Always eager to collaborate on creative and impactful projects.
 - ⚡ Fun Fact: I love photography, chess, and play the TABLA & acoustic drums.
 
