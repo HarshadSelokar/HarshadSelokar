@@ -25,6 +25,11 @@
 - ⚡ Fun Fact: I love photography, chess, and play the TABLA & acoustic drums.
 
 ---
+## 🏆 Achievements
+
+- 🥇 **6X Hackathon Winner**
+- 🥈 Multiple National & College-Level Hackathons
+---
 
 ## 🌐 Socials
 
