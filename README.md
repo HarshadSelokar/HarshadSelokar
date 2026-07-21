@@ -28,7 +28,7 @@
 ## 🏆 Achievements
 
 - 🥇 **6X Hackathon Winner**
-- 🥈 Multiple National & College-Level Hackathons
+- 🥈 **25+ Hackathon Participation**
 ---
 
 ## 🌐 Socials
